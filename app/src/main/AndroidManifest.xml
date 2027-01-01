@@ -5,6 +5,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
+        android:icon="@android:drawable/ic_btn_speak_now"
         android:label="Voice Reader"
         android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar">
 
